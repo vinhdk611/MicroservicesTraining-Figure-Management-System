@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: ProductService
+  mongodb:
+    uri: mongodb://root:Khoavinh69%21@localhost:27017/product_service_fsm?authSource=admin
+

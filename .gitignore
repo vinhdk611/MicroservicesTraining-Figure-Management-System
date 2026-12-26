@@ -1,0 +1,27 @@
+# Build outputs (Maven / Gradle / Java)
+**/target/
+**/build/
+*.class
+*.jar
+*.war
+*.log
+
+# IDE (IntelliJ / VS Code)
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env & Secrets
+.env
+*.local
+application-local.*
+application-prod.*
+application-secret.*
+*.key
+*.pem
+*.p12
+*.jks
